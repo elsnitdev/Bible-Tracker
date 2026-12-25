@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ocean-primary: #0058e1;
+  --ocean-hover: #0049bd;
+  --ocean-dark: #003b99;
+  --ocean-soft: #dbeafe;
+  --ocean-tint: #eff6ff;
+  --ocean-light: #3b82f6;
+
+  --surface-card: #ffffff;
+  --surface-canvas: #f8fafc;
+  --surface-border: #e2e8f0;
+  --surface-border-strong: #cbd5e1;
+
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+
+  --status-success: #16a34a;
+  --status-success-soft: #dcfce7;
+  --status-danger: #dc2626;
+  --status-danger-soft: #fee2e2;
+  --status-warning: #d97706;
+  --status-warning-soft: #fef3c7;
+}
+
+@layer base {
+  html {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    overflow-x: hidden;
+  }
+}
+
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
